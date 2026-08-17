@@ -28,3 +28,9 @@ The grammar and vocabulary come from Koji Fox's _A Lesson in Dragonspeak_, rende
 ## License
 
 AGPL-3.0-or-later. See [LICENSE.md](LICENSE.md).
+
+## Support
+
+Like what I do? Buy me a coffee! 
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/G2G2FH11R)
