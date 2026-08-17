@@ -1,0 +1,17 @@
+{
+  "Author": "zerothescyther",
+  "Name": "DragonSpeak",
+  "InternalName": "DragonSpeak",
+  "AssemblyVersion": "1.0.0.0",
+  "Punchline": "Google Translate, but for dragonspeak.",
+  "Description": "A scratchpad translator for the FFXIV dragon tongue. Type English, get dragonspeak with proper Verb-Object-Subject grammar, and copy it out in one click. Translates both directions, and ships the full 'A Lesson in Dragonspeak' text plus the canon dictionary as an in-game reader.\n\n/dragonspeak - open the translator\n/dragonspeak guide - open the lesson and dictionary",
+  "RepoUrl": "https://github.com/ZeroTheScyther/DragonSpeak",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 15,
+  "Tags": [
+    "roleplay",
+    "utility",
+    "translation",
+    "dragonspeak"
+  ]
+}
